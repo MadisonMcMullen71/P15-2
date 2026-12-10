@@ -35,7 +35,7 @@ void randomize(int arr[], int size){
     {
         int j = rand() % (i + 1);
 
-        int temp = arr[j];
+        int temp = arr[j]; 
         arr[j] = arr[i];
         arr[i] = temp;
     }
