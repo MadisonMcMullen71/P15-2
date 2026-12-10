@@ -38,7 +38,7 @@ void randomize(int arr[], int size){
         int temp = arr[j]; 
         arr[j] = arr[i];
         arr[i] = temp;
-    }
+    } 
 }
 
 void makeCard(int card[][SIZE]){
